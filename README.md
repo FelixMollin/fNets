@@ -1,38 +1,54 @@
-# Neural Network package to consecutively add data to the Model 
+# fNets
 
-This project is here to create powerful Neural Networks when not much data can 
-be provided at the moment, but more data can be provided in the future. 
-Like in quantative trading where every new trade can be crucial data to be added 
-to your training dataset. 
+**A neural network package for models that grow with your data.**
 
-* Create easy to understand Neural Networks
-* Create simple Neural Networks to be run on small devices
-* Perpetually integrate new training data
-* easy Neural Network scaling
+fNets helps you build small, easy-to-understand neural networks when you only have a little training data today, but expect more tomorrow. Instead of retraining from scratch every time, you can keep integrating new samples into your model.
+
+A use case could be in stock data: every new trade is valuable data, and your model should be able to learn from it as it arrives.
+
+## Features
+
+- **Easy to understand:** simple network structures you can reason about
+- **Lightweight:** small networks that can run on constrained devices
+- **Incremental:** perpetually integrate new training data
+- **Scalable:** grow your network as your dataset grows
 
 ## Illustration
 
-<img width="1386" height="426" alt="Image" src="https://github.com/user-attachments/assets/c57aba24-9630-4011-b21a-d6ba9f83690a" />
+<img src="assets/illustration.svg" alt="fNets illustration: a small network trained on a few samples, then receiving new data, then scaled up to a larger network" width="100%" />
 
-## How to install fNets via pip
+## Installation
 
-1. run in command prompt: 
+Install directly from GitHub with pip:
 
-```
+```bash
 pip install git+https://github.com/FelixMollin/fNets
 ```
 
-2. import fNets into your .py projects
+Then import it in your Python project:
 
-HELP: https://stackoverflow.com/questions/15268953/how-to-install-python-package-from-github
+```python
+import fNets
+```
 
-## Find a bug?
+> **Note:** This requires [Git](https://git-scm.com/) to be installed. For more help installing Python packages from GitHub, see [this Stack Overflow thread](https://stackoverflow.com/questions/15268953/how-to-install-python-package-from-github).
 
-If you find an issue please submit an improvement via the GitHub Issues Tab. 
+## Reporting bugs
 
-## Work in progress
+Found a bug or have an idea for an improvement? Please open an issue in the [GitHub Issues tab](https://github.com/FelixMollin/fNets/issues) and include:
 
-This is an open project, work is ongoing. 
+- what you expected to happen and what happened instead
+- a minimal code snippet to reproduce the problem
+- your Python version and operating system
 
-Some issues are:
-* for saving and loading the FFNet the types List is not yet formated to .json and thus can not be read 
+## Project status
+
+fNets is an open project and work is ongoing. APIs may change.
+
+### Known issues
+
+- **Saving and loading `FFNet`:** the `List` type is not yet serialized to JSON, so saved models cannot currently be read back in.
+
+## Contributing
+
+Contributions are welcome. Feel free to fork the repository and open a pull request, or start a discussion in an issue first if you're planning a larger change.
