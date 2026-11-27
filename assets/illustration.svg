@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">fNets: a neural network that grows with your data</title>
+<desc id="d">Three stages: a small network trained on a few samples, the same network receiving new data, and a larger network trained on the full dataset. New neurons and samples are highlighted.</desc>
+<style>
+:root{--bg:#ffffff;--text:#1f2328;--muted:#656d76;--edge:#b8c0cc;--node:#d0d7de;--node-stroke:#57606a;--accent:#0969da;--panel:#f6f8fa;--panel-stroke:#d0d7de}
+@media (prefers-color-scheme: dark){:root{--bg:#0d1117;--text:#e6edf3;--muted:#8b949e;--edge:#3d444d;--node:#30363d;--node-stroke:#8b949e;--accent:#58a6ff;--panel:#161b22;--panel-stroke:#30363d}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:var(--text)}
+.title{font-size:20px;font-weight:600}.cap{font-size:14px;fill:var(--muted)}.lbl{font-size:13px;fill:var(--muted)}
+</style>
+<rect width="1200" height="360" rx="12" fill="var(--bg)"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker></defs>
+<rect x="30" y="16" width="340" height="328" rx="10" fill="var(--panel)" stroke="var(--panel-stroke)"/>
+<text class="title" x="200" y="48" text-anchor="middle">1 · Start small</text>
+<line x1="70.0" y1="111.0" x2="200.0" y2="133.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="70.0" y1="111.0" x2="200.0" y2="177.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="70.0" y1="155.0" x2="200.0" y2="133.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="70.0" y1="155.0" x2="200.0" y2="177.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="70.0" y1="199.0" x2="200.0" y2="133.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="70.0" y1="199.0" x2="200.0" y2="177.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="200.0" y1="133.0" x2="330.0" y2="155.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="200.0" y1="177.0" x2="330.0" y2="155.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<circle cx="70.0" cy="111.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="70.0" cy="155.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="70.0" cy="199.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="200.0" cy="133.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="200.0" cy="177.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="330.0" cy="155.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<text class="lbl" x="70.0" y="244" text-anchor="middle">input</text>
+<text class="lbl" x="200.0" y="244" text-anchor="middle">hidden</text>
+<text class="lbl" x="330.0" y="244" text-anchor="middle">output</text>
+<circle cx="170.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="190.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="210.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="230.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<text class="cap" x="200" y="316" text-anchor="middle">a few samples</text>
+<rect x="430" y="16" width="340" height="328" rx="10" fill="var(--panel)" stroke="var(--panel-stroke)"/>
+<text class="title" x="600" y="48" text-anchor="middle">2 · New data arrives</text>
+<line x1="470.0" y1="111.0" x2="600.0" y2="111.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="470.0" y1="111.0" x2="600.0" y2="155.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="470.0" y1="111.0" x2="600.0" y2="199.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="470.0" y1="155.0" x2="600.0" y2="111.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="470.0" y1="155.0" x2="600.0" y2="155.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="470.0" y1="155.0" x2="600.0" y2="199.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="470.0" y1="199.0" x2="600.0" y2="111.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="470.0" y1="199.0" x2="600.0" y2="155.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="470.0" y1="199.0" x2="600.0" y2="199.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="600.0" y1="111.0" x2="730.0" y2="155.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="600.0" y1="155.0" x2="730.0" y2="155.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="600.0" y1="199.0" x2="730.0" y2="155.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<circle cx="470.0" cy="111.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="470.0" cy="155.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="470.0" cy="199.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="600.0" cy="111.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="600.0" cy="155.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="600.0" cy="199.0" r="12" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+<circle cx="730.0" cy="155.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<text class="lbl" x="470.0" y="244" text-anchor="middle">input</text>
+<text class="lbl" x="600.0" y="244" text-anchor="middle">hidden</text>
+<text class="lbl" x="730.0" y="244" text-anchor="middle">output</text>
+<circle cx="530.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="550.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="570.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="590.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="610.0" cy="282" r="5.5" fill="var(--accent)"/>
+<circle cx="630.0" cy="282" r="5.5" fill="var(--accent)"/>
+<circle cx="650.0" cy="282" r="5.5" fill="var(--accent)"/>
+<circle cx="670.0" cy="282" r="5.5" fill="var(--accent)"/>
+<text class="cap" x="600" y="316" text-anchor="middle">+ new samples, same model keeps learning</text>
+<rect x="830" y="16" width="340" height="328" rx="10" fill="var(--panel)" stroke="var(--panel-stroke)"/>
+<text class="title" x="1000" y="48" text-anchor="middle">3 · Scale the network</text>
+<line x1="870.0" y1="111.0" x2="956.7" y2="89.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="111.0" x2="956.7" y2="133.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="111.0" x2="956.7" y2="177.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="111.0" x2="956.7" y2="221.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="870.0" y1="155.0" x2="956.7" y2="89.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="155.0" x2="956.7" y2="133.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="155.0" x2="956.7" y2="177.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="155.0" x2="956.7" y2="221.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="870.0" y1="199.0" x2="956.7" y2="89.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="199.0" x2="956.7" y2="133.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="199.0" x2="956.7" y2="177.0" stroke="var(--edge)" stroke-width="1.2" opacity="0.8"/>
+<line x1="870.0" y1="199.0" x2="956.7" y2="221.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="89.0" x2="1043.3" y2="89.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="89.0" x2="1043.3" y2="133.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="89.0" x2="1043.3" y2="177.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="89.0" x2="1043.3" y2="221.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="133.0" x2="1043.3" y2="89.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="133.0" x2="1043.3" y2="133.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="133.0" x2="1043.3" y2="177.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="133.0" x2="1043.3" y2="221.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="177.0" x2="1043.3" y2="89.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="177.0" x2="1043.3" y2="133.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="177.0" x2="1043.3" y2="177.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="177.0" x2="1043.3" y2="221.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="221.0" x2="1043.3" y2="89.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="221.0" x2="1043.3" y2="133.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="221.0" x2="1043.3" y2="177.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="956.7" y1="221.0" x2="1043.3" y2="221.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="1043.3" y1="89.0" x2="1130.0" y2="155.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="1043.3" y1="133.0" x2="1130.0" y2="155.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="1043.3" y1="177.0" x2="1130.0" y2="155.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<line x1="1043.3" y1="221.0" x2="1130.0" y2="155.0" stroke="var(--accent)" stroke-width="1.2" opacity="0.7"/>
+<circle cx="870.0" cy="111.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="870.0" cy="155.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="870.0" cy="199.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="956.7" cy="89.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="956.7" cy="133.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="956.7" cy="177.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<circle cx="956.7" cy="221.0" r="12" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+<circle cx="1043.3" cy="89.0" r="12" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+<circle cx="1043.3" cy="133.0" r="12" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+<circle cx="1043.3" cy="177.0" r="12" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+<circle cx="1043.3" cy="221.0" r="12" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+<circle cx="1130.0" cy="155.0" r="12" fill="var(--node)" stroke="var(--node-stroke)" stroke-width="1.5"/>
+<text class="lbl" x="870.0" y="244" text-anchor="middle">input</text>
+<text class="lbl" x="956.7" y="244" text-anchor="middle">hidden</text>
+<text class="lbl" x="1043.3" y="244" text-anchor="middle">hidden</text>
+<text class="lbl" x="1130.0" y="244" text-anchor="middle">output</text>
+<circle cx="870.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="890.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="910.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="930.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="950.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="970.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="990.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="1010.0" cy="282" r="5.5" fill="var(--node-stroke)"/>
+<circle cx="1030.0" cy="282" r="5.5" fill="var(--accent)"/>
+<circle cx="1050.0" cy="282" r="5.5" fill="var(--accent)"/>
+<circle cx="1070.0" cy="282" r="5.5" fill="var(--accent)"/>
+<circle cx="1090.0" cy="282" r="5.5" fill="var(--accent)"/>
+<circle cx="1110.0" cy="282" r="5.5" fill="var(--accent)"/>
+<circle cx="1130.0" cy="282" r="5.5" fill="var(--accent)"/>
+<text class="cap" x="1000" y="316" text-anchor="middle">a larger model for a larger dataset</text>
+<line x1="376" y1="180" x2="426" y2="180" stroke="var(--accent)" stroke-width="2.5" marker-end="url(#ar)"/>
+<text class="lbl" x="401" y="168" text-anchor="middle" style="fill:var(--accent)">+ data</text>
+<line x1="776" y1="180" x2="826" y2="180" stroke="var(--accent)" stroke-width="2.5" marker-end="url(#ar)"/>
+<text class="lbl" x="801" y="168" text-anchor="middle" style="fill:var(--accent)">+ data</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo5MDExNDY4MC1iMDZlLTRmMTktYWI1NC0yZDE5Y2JiN2IzNDcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFqK994Uv52vUvd6EqLFLsoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo2MWRmMjFjZi0xYWQ5LTQ0ZDctYjNmZS05MGYwOTlkMDQ0YjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4gceP8t6Ma48svdnTQLaqwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggN1WO/RFKSSQsYA+WIz+in1wZ/BkdIxYYBbAnERIPB9WkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCaJHqn8acgVcZiQB0en7HQAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIP8BWNOcFFZ38qsd9GT9gsZkRth6rxYOOiLAzjvGQMnvZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTLtZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjkwMTE0NjgwLWIwNmUtNGYxOS1hYjU0LTJkMTljYmI3YjM0Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQzMWVjZjIwLThkY2QtNGFlZC1hNThjLWQ5N2I5ZjY1YmI2YnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA3VY79EUpJJCxgD5YjP6KfXBn8GR0jFhgFsCcREg8H1aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggaYB/mwHiY0NQLYGDHNG2+AQ/TMXKtGYkOSv9FIuJ8jqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg/dSBVigxBfL6BCrbOmRhSgjRG5w3H2Yc4sDEqnQ7D150Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQBM8518pf0LVuGQlLrj7QACzaqk5SjwaIPX2WA4eMPnFpHk+ellkgIagx2svlpesMSFBDznyAUC1H4s1HEAFDs4=</c2pa:manifest></metadata></svg>
